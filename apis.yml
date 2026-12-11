@@ -1,0 +1,29 @@
+aid: chopit-app
+name: Chop it
+description: 'Chop it is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/chopit-app/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-11'
+modified: '2026-12-11'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://chopit.app
+- type: Documentation
+  url: https://chopit.app/api/docs
+x-submission-notes: 'Chop it AI Ltd: keyless public REST search over public recipes, meal plans, cooking
+  guides (Markdown passage + link to source); apis.json https://chopit.app/apis.json, OpenAPI 3.1 https://chopit.app/api/openapi.json,
+  /.well-known/search'
+x-submission-probe: root 200, invented path 404, docs/apis.json/openapi.json 200
