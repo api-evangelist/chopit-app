@@ -1,4 +1,4 @@
-# Chop it
+# Chop it AI Ltd
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,118 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Chop it is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://chopit.app
+Chop it (Chop it AI Ltd) is a meal planning app for households in the UK and US: pick a week of dinners, use what is in the pantry and build an aisle-grouped shopping list that opens as searches at UK supermarkets. It runs on iPhone, Android and inside ChatGPT. It publishes a keyless public REST API for searching and looking up public recipes, meal plans and cooking guides, and a remote Streamable HTTP MCP server with OAuth (PKCE, dynamic client registration) for account tools.
+
+**Areas:** Recipes · Meal Planning · Food · Search · MCP · Shopping Lists · Consumer
+
+## Chop it AI Ltd on APIs.io
+
+Everything profiled for Chop it AI Ltd is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/chopit-app/](https://apis.io/providers/chopit-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Chop it Public REST API](https://apis.io/apis/chopit-app/chopit-app-public-rest-api/) — Keyless public REST API to search public recipes, weekly meal plans and cooking guides (Markdown passages with links to the source page), look up published…
+- [Chop it MCP Server](https://apis.io/apis/chopit-app/chopit-app-mcp-server/) — Remote Streamable HTTP MCP server used by the ChatGPT integration and custom connectors: anonymous recipe search plus OAuth-gated account tools for This…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Chop it AI Ltd API Rules](https://apis.io/rules/chopit-app/chopit-app-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Chop it AI Ltd Authentication](https://apis.io/security/chopit-app/chopit-app-authentication/)
+- [Chop it AI Ltd Domain Security](https://apis.io/security/chopit-app/chopit-app-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Chop it AI Ltd Scopes](https://apis.io/scopes/chopit-app/chopit-app-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Chop it AI Ltd Plans Pricing](https://apis.io/plans/chopit-app/chopit-app-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Chop it AI Ltd Rate Limits](https://apis.io/rate-limits/chopit-app/chopit-app-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://chopit.app)
+- [Documentation](https://chopit.app/api/docs)
+- [Getting started](https://chopit.app/agents.md)
+- [Support](https://chopit.app/support)
+- [Blog](https://chopit.app/blog)
+- [Terms of service](https://chopit.app/terms)
+- [Privacy policy](https://chopit.app/privacy)
+
+## API Evangelist rating
+
+**Kin Score 45.1** — developing · rubric 0.27.0 · scored 2026-12-13
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 33.9 |
+| Contract governance | 65.5 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 46.9 |
+| Access clarity | 40.0 |
+
+**Agent readiness 41.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/chopit-app/](https://apis.io/providers/chopit-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Chop it AI Ltd: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/chopit-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
