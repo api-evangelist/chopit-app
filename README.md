@@ -81,6 +81,12 @@ Everything profiled for Chop it AI Ltd is published on APIs.io rather than in th
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Chop it AI Ltd Agentic Access](https://apis.io/agentic-access/chopit-app/chopit-app-agentic-access/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -126,34 +132,34 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.1** — developing · rubric 0.27.0 · scored 2026-12-13
+**Kin Score 43.5** — developing · rubric 0.30.0 · scored 2026-12-13
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 33.9 |
+| Discoverability | 88.3 |
+| Contract quality | 28.6 |
 | Contract governance | 65.5 |
-| Operational transparency | 15.8 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 46.9 |
-| Access clarity | 40.0 |
+| Access clarity | 32.3 |
 
-**Agent readiness 41.1** — agent-ready (gated down from agent-native)
+**Agent readiness 45.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | deployed |
 | Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -161,10 +167,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/chopit-app/](https://apis.io/providers/chopit-app/).
 
