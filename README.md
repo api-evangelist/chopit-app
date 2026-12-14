@@ -81,6 +81,12 @@ Everything profiled for Chop it AI Ltd is published on APIs.io rather than in th
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [chopit](https://apis.io/servers/chopit-app/chopit/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -132,32 +138,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 43.5** — developing · rubric 0.30.0 · scored 2026-12-13
+**Kin Score 40.9** — developing · rubric 0.35.0 · scored 2026-12-12
 
 | Facet | Score |
 |---|---|
-| Discoverability | 88.3 |
-| Contract quality | 28.6 |
-| Contract governance | 65.5 |
+| Discoverability | 91.7 |
+| Contract quality | 41.3 |
+| Contract governance | 18.2 |
 | Operational transparency | 14.3 |
-| Developer ergonomics | 46.9 |
-| Access clarity | 32.3 |
+| Developer ergonomics | 46.5 |
+| Access clarity | 34.0 |
 
-**Agent readiness 45.3** — agent-ready (gated down from agent-native)
+**Agent readiness 41.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | deployed |
 | Agent Card | conformant |
@@ -167,12 +173,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
 
 **Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
